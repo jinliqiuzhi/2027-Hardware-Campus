@@ -1,7 +1,533 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218021,
+      "title": "电控工程师（冰箱冷柜产品）(J10615)",
+      "company": "澳柯玛",
+      "brand": "澳柯玛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://aucma.zhiye.com/campus/detail?jobAdId=43f32ae3-4aa5-4883-9626-8273f7b23e26",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "硬件工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工学",
+        "电子信息类",
+        "电子科学与技术",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生专业（一级学科和专业学位类别）：电气工程、控制科学与工程、电子科学与技术、计算机科学与技术、电子信息、信息与通信工程、软件工程",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "单片机",
+        "电路硬件",
+        "PCB设计",
+        "PLC专业知识",
+        "常用元器件接口电路",
+        "原理图与电气图纸设计",
+        "大学英语CET-4及以上",
+        "EXCEL、WORD、PPT等常用办公软件"
+      ],
+      "posted_at": "2026-12-21T08:50:54",
+      "first_seen_at": "2026-12-21T19:45:21.557017",
+      "last_seen_at": "2026-12-21T19:46:33.370379"
+    },
+    {
+      "id": 1218022,
+      "title": "电控工程师（生物医疗产品）(J10616)",
+      "company": "澳柯玛",
+      "brand": "澳柯玛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://aucma.zhiye.com/campus/detail?jobAdId=fff7e97d-8bae-46de-b068-f2b527a04bb1",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "电子工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电子信息类",
+        "电子科学与技术",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：硕士研究生专业（一级学科和专业学位类别）：电气工程、控制科学与工程、电子科学与技术、计算机科学与技术、电子信息、信息与通信工程、软件工程",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "单片机",
+        "电路硬件",
+        "PCB设计",
+        "PLC专业知识",
+        "常用元器件接口电路",
+        "原理图与电气图纸设计",
+        "大学英语CET-4及以上",
+        "EXCEL",
+        "WORD",
+        "PPT"
+      ],
+      "posted_at": "2026-12-21T08:48:25",
+      "first_seen_at": "2026-12-21T19:45:21.557017",
+      "last_seen_at": "2026-12-21T19:46:43.770478"
+    },
+    {
+      "id": 1217371,
+      "title": "无人装备软件开发(J13426)",
+      "company": "湖南云箭集团有限公司",
+      "brand": "湖南云箭集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12Tipp30sgWX18KmTZ2QB16s.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232381507451230216",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "计算机、人工智能、电子技术、软件工程、模式识别、控制工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "飞行控制算法开发",
+        "ARM架构",
+        "飞控嵌入式软件开发",
+        "IMU、GPS、气压计、光流等传感器驱动",
+        "PX4、Ardupilot等开源飞控平台",
+        "软硬件在环仿真",
+        "飞行测试",
+        "参数调试",
+        "日志分析",
+        "ROS系统",
+        "机载软件的代码开发",
+        "接口对接与协议对齐",
+        "跨模块通信适配",
+        "应用软件集成联调",
+        "功能测试",
+        "性能优化",
+        "半实物仿真",
+        "外场飞行测试",
+        "QT",
+        "业务逻辑处理模块的设计与开发",
+        "软硬件联调",
+        "外场测试",
+        "应用软件开发",
+        "全局路径规划",
+        "局部路径规划",
+        "避障决策",
+        "轨迹生成与规划调优",
+        "激光雷达、相机、毫米波雷达等感知数据处理",
+        "目标检测",
+        "障碍物识别",
+        "多传感器融合",
+        "底盘线控接口",
+        "车辆控制算法",
+        "控制指令适配",
+        "底盘状态反馈与安全控制"
+      ],
+      "posted_at": "2026-12-21T03:02:41",
+      "first_seen_at": "2026-12-21T19:07:52.170362",
+      "last_seen_at": "2026-12-21T20:31:04.406010"
+    },
+    {
+      "id": 1217543,
+      "title": "电气系统设计(J13421)",
+      "company": "湖南云箭集团有限公司",
+      "brand": "湖南云箭集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12Tipp30sgWX18KmTZ2QB16s.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232381446784817158",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "系统集成",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "电子科学与技术",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电子科学与技术、电气工程及其自动化、自动化等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T03:02:13",
+      "first_seen_at": "2026-12-21T19:17:14.640377",
+      "last_seen_at": "2026-12-21T19:19:23.029899"
+    },
+    {
+      "id": 1217373,
+      "title": "电气系统设计(J13421)",
+      "company": "湖南云箭集团有限公司",
+      "brand": "湖南云箭集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12Tipp30sgWX18KmTZ2QB16s.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232381446784817158",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "电子科学与技术",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电子科学与技术、电气工程及其自动化、自动化等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T03:02:13",
+      "first_seen_at": "2026-12-21T19:07:52.170362",
+      "last_seen_at": "2026-12-21T20:29:22.605464"
+    },
+    {
+      "id": 1219345,
+      "title": "嵌入式驱动开发-杭州",
+      "company": "联芸科技",
+      "brand": "联芸科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2hZLFd2fNTK3282EQa3PJvZf.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://maxio-tech1.zhiye.com/campus/detail?jobAdId=30d5ca8a-0ac2-46da-8213-c9d6ae167d2f",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "驱动开发工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，电子信息、计算机、通信、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机软件基础",
+        "C/C++/Python程序设计"
+      ],
+      "posted_at": "2026-12-21T02:58:47",
+      "first_seen_at": "2026-12-21T21:58:28.031729",
+      "last_seen_at": "2026-12-21T21:59:22.653363"
+    },
+    {
+      "id": 1218921,
+      "title": "电子电路设计师(J14681)",
+      "company": "中国兵器工业集团江山重工研究院有限公司",
+      "brand": "中国兵器工业集团江山重工研究院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232367351322908680",
+      "status": "open",
+      "cities": [
+        "南京",
+        "襄阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "襄阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "电路设计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电子信息工程",
+        "通信工程",
+        "自动化"
+      ],
+      "graduation_requirement": "具备硬件开发或电子类项目实践经验，应届毕业生需有高质量课程设计、竞赛项目或实习经历支撑；",
+      "major_requirement": "硕士研究生及以上学历，电子信息工程、通信工程、自动化、电气工程、测试计量技术及仪器等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "模拟电路",
+        "数字电路",
+        "电源管理",
+        "信号完整性基础理论",
+        "硬件设计",
+        "Altium Designer、Cadence Allegro或PADS等至少一种EDA工具",
+        "原理图设计",
+        "PCB协同评审",
+        "常用测试仪器（示波器、逻辑分析仪、频谱分析仪、万用表等）的操作与数据分析方法",
+        "技术文档编写能力"
+      ],
+      "posted_at": "2026-12-21T00:42:02",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:17:45.615302"
+    },
+    {
+      "id": 1217284,
+      "title": "嵌入式软件开发工程师",
+      "company": "中远海运（广州）有限公司",
+      "brand": "中远海运",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232404003147749374",
+      "status": "open",
+      "cities": [
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "电子信息类",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生及以上学历，电子信息、自动化、计算机、软件工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 14000,
+      "salary_max": 15000,
+      "skills": [
+        "C/C++语言基础",
+        "数据结构",
+        "Linux基本命令",
+        "嵌入式开发流程",
+        "MCU（STM32等）",
+        "嵌入式Linux",
+        "UART、I2C、SPI、CAN等原理与驱动开发",
+        "TCP/IP协议栈",
+        "常用通信协议",
+        "软硬件联调能力",
+        "示波器、逻辑分析仪等工具",
+        "良好编程习惯"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:06:03.131071",
+      "last_seen_at": "2026-12-21T20:38:33.376155"
+    },
     {
       "id": 1216665,
       "title": "电气工程师（上海）-内部可见",
@@ -58,7 +584,7 @@
       ],
       "posted_at": "2026-12-18T09:12:54",
       "first_seen_at": "2026-12-18T21:52:41.347985",
-      "last_seen_at": "2026-12-20T21:56:26.098570"
+      "last_seen_at": "2026-12-21T21:56:30.256684"
     },
     {
       "id": 1216431,
@@ -120,7 +646,7 @@
       ],
       "posted_at": "2026-12-18T09:05:18",
       "first_seen_at": "2026-12-18T21:06:31.147001",
-      "last_seen_at": "2026-12-20T21:06:30.534695"
+      "last_seen_at": "2026-12-21T21:12:29.604601"
     },
     {
       "id": 1216701,
@@ -182,7 +708,7 @@
       ],
       "posted_at": "2026-12-18T06:10:04",
       "first_seen_at": "2026-12-18T22:04:21.515052",
-      "last_seen_at": "2026-12-20T22:04:42.592567"
+      "last_seen_at": "2026-12-21T22:06:29.471973"
     },
     {
       "id": 1216322,
@@ -241,7 +767,7 @@
       ],
       "posted_at": "2026-12-18T04:07:32",
       "first_seen_at": "2026-12-18T20:58:49.942237",
-      "last_seen_at": "2026-12-20T23:38:04.132805"
+      "last_seen_at": "2026-12-21T21:04:29.298681"
     },
     {
       "id": 1216323,
@@ -302,7 +828,7 @@
       ],
       "posted_at": "2026-12-18T04:03:15",
       "first_seen_at": "2026-12-18T20:58:49.942237",
-      "last_seen_at": "2026-12-20T23:38:04.132805"
+      "last_seen_at": "2026-12-21T21:04:29.298681"
     },
     {
       "id": 1215124,
@@ -366,7 +892,7 @@
       ],
       "posted_at": "2026-12-18T03:42:16",
       "first_seen_at": "2026-12-18T19:06:32.248072",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1215125,
@@ -430,7 +956,7 @@
       ],
       "posted_at": "2026-12-18T03:41:34",
       "first_seen_at": "2026-12-18T19:06:32.248072",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1215127,
@@ -488,7 +1014,7 @@
       ],
       "posted_at": "2026-12-18T03:40:39",
       "first_seen_at": "2026-12-18T19:06:32.248072",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1215129,
@@ -546,7 +1072,7 @@
       ],
       "posted_at": "2026-12-18T03:40:22",
       "first_seen_at": "2026-12-18T19:06:32.248072",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1215532,
@@ -604,7 +1130,7 @@
       ],
       "posted_at": "2026-12-18T03:01:10",
       "first_seen_at": "2026-12-18T19:27:02.855827",
-      "last_seen_at": "2026-12-20T19:26:38.042371"
+      "last_seen_at": "2026-12-21T19:27:06.106513"
     },
     {
       "id": 1216311,
@@ -670,7 +1196,7 @@
       ],
       "posted_at": "2026-12-18T02:58:49",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1215681,
@@ -716,7 +1242,7 @@
       ],
       "posted_at": "2026-12-18T01:19:28",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-20T20:36:07.650687"
+      "last_seen_at": "2026-12-21T19:43:31.005668"
     },
     {
       "id": 1215688,
@@ -770,7 +1296,7 @@
       ],
       "posted_at": "2026-12-18T01:18:33",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-20T20:36:07.650687"
+      "last_seen_at": "2026-12-21T19:43:31.005668"
     },
     {
       "id": 1215691,
@@ -828,7 +1354,7 @@
       ],
       "posted_at": "2026-12-18T01:18:06",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-20T20:36:07.650687"
+      "last_seen_at": "2026-12-21T19:43:31.005668"
     },
     {
       "id": 1214075,
@@ -892,7 +1418,7 @@
       ],
       "posted_at": "2026-12-17T08:03:40",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1214076,
@@ -962,7 +1488,7 @@
       ],
       "posted_at": "2026-12-17T07:57:26",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1213375,
@@ -1028,7 +1554,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-20T19:10:46.880808"
+      "last_seen_at": "2026-12-21T19:28:57.762595"
     },
     {
       "id": 1213371,
@@ -1092,7 +1618,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-20T19:10:46.880808"
+      "last_seen_at": "2026-12-21T19:28:57.762595"
     },
     {
       "id": 1213370,
@@ -1160,7 +1686,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-20T19:10:46.880808"
+      "last_seen_at": "2026-12-21T19:28:57.762595"
     },
     {
       "id": 1213286,
@@ -1226,7 +1752,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-20T19:20:03.378818"
+      "last_seen_at": "2026-12-21T19:18:38.989277"
     },
     {
       "id": 1213281,
@@ -1294,7 +1820,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-20T19:20:03.378818"
+      "last_seen_at": "2026-12-21T19:18:38.989277"
     },
     {
       "id": 1212529,
@@ -1355,7 +1881,7 @@
       ],
       "posted_at": "2026-12-16T09:48:44",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1212526,
@@ -1419,7 +1945,7 @@
       ],
       "posted_at": "2026-12-16T09:48:06",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1212525,
@@ -1484,7 +2010,7 @@
       ],
       "posted_at": "2026-12-16T09:48:04",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1212524,
@@ -1545,7 +2071,7 @@
       ],
       "posted_at": "2026-12-16T09:48:01",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1212522,
@@ -1610,7 +2136,7 @@
       ],
       "posted_at": "2026-12-16T09:47:58",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1212645,
@@ -1692,7 +2218,7 @@
       ],
       "posted_at": "2026-12-16T05:44:51",
       "first_seen_at": "2026-12-16T21:00:32.385131",
-      "last_seen_at": "2026-12-20T21:04:22.972190"
+      "last_seen_at": "2026-12-21T21:10:23.416569"
     },
     {
       "id": 1212516,
@@ -1752,7 +2278,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:54:20.312267",
-      "last_seen_at": "2026-12-20T21:04:27.973443"
+      "last_seen_at": "2026-12-21T20:03:02.511544"
     },
     {
       "id": 1212254,
@@ -1821,7 +2347,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1209499,
@@ -1888,7 +2414,7 @@
       ],
       "posted_at": "2026-12-14T19:05:01.926000",
       "first_seen_at": "2026-12-15T19:37:51.444883",
-      "last_seen_at": "2026-12-20T19:35:46.489896"
+      "last_seen_at": "2026-12-21T19:37:50.879055"
     },
     {
       "id": 1209497,
@@ -1954,7 +2480,7 @@
       ],
       "posted_at": "2026-12-14T19:05:01.926000",
       "first_seen_at": "2026-12-15T19:37:38.530081",
-      "last_seen_at": "2026-12-20T19:35:30.422909"
+      "last_seen_at": "2026-12-21T19:37:34.773401"
     },
     {
       "id": 1210449,
@@ -2016,7 +2542,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1210138,
@@ -2076,7 +2602,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:46:54.912362",
-      "last_seen_at": "2026-12-20T20:57:17.027859"
+      "last_seen_at": "2026-12-21T20:26:51.324798"
     },
     {
       "id": 1210136,
@@ -2142,7 +2668,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:46:54.912362",
-      "last_seen_at": "2026-12-20T20:57:17.027859"
+      "last_seen_at": "2026-12-21T20:26:51.324798"
     },
     {
       "id": 1206345,
@@ -2192,7 +2718,7 @@
       "skills": [],
       "posted_at": "2026-12-14T07:05:38",
       "first_seen_at": "2026-12-14T19:09:20.871008",
-      "last_seen_at": "2026-12-20T19:09:24.497192"
+      "last_seen_at": "2026-12-21T19:09:32.739372"
     },
     {
       "id": 1206286,
@@ -2248,7 +2774,7 @@
       "skills": [],
       "posted_at": "2026-12-14T07:04:12",
       "first_seen_at": "2026-12-14T19:05:51.039200",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1206795,
@@ -2318,7 +2844,7 @@
       ],
       "posted_at": "2026-12-14T02:41:26.780000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-20T19:23:28.822119"
+      "last_seen_at": "2026-12-21T19:25:53.788759"
     },
     {
       "id": 1206736,
@@ -2388,7 +2914,7 @@
       ],
       "posted_at": "2026-12-14T02:41:26.780000",
       "first_seen_at": "2026-12-14T19:22:31.510738",
-      "last_seen_at": "2026-12-20T19:22:19.755437"
+      "last_seen_at": "2026-12-21T19:25:02.393385"
     },
     {
       "id": 1208279,
@@ -2455,7 +2981,7 @@
       ],
       "posted_at": "2026-12-14T01:29:13",
       "first_seen_at": "2026-12-14T21:56:48.416298",
-      "last_seen_at": "2026-12-20T22:00:32.458727"
+      "last_seen_at": "2026-12-21T22:01:12.104664"
     },
     {
       "id": 1207901,
@@ -2517,7 +3043,7 @@
       "skills": [],
       "posted_at": "2026-12-11T11:22:26",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1204230,
@@ -2575,7 +3101,7 @@
       ],
       "posted_at": "2026-12-11T03:30:25",
       "first_seen_at": "2026-12-11T19:27:11.875853",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1204021,
@@ -2742,7 +3268,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-10T19:30:18.335628",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1201967,
@@ -2793,7 +3319,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-10T19:30:18.335628",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1201589,
@@ -2850,7 +3376,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1201588,
@@ -2903,7 +3429,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1202838,
@@ -2988,7 +3514,7 @@
       ],
       "posted_at": "2026-12-10T06:22:11",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1202863,
@@ -3048,7 +3574,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1201596,
@@ -3113,7 +3639,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1201594,
@@ -3171,7 +3697,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1201821,
@@ -3227,7 +3753,7 @@
       ],
       "posted_at": "2026-12-09T14:30:21",
       "first_seen_at": "2026-12-10T19:19:57.900052",
-      "last_seen_at": "2026-12-20T19:15:05.627730"
+      "last_seen_at": "2026-12-21T19:15:16.406437"
     },
     {
       "id": 1201824,
@@ -3281,7 +3807,7 @@
       ],
       "posted_at": "2026-12-09T14:25:32",
       "first_seen_at": "2026-12-10T19:19:57.900052",
-      "last_seen_at": "2026-12-20T19:15:05.627730"
+      "last_seen_at": "2026-12-21T19:15:16.406437"
     },
     {
       "id": 1199810,
@@ -3342,7 +3868,7 @@
       ],
       "posted_at": "2026-12-09T10:47:46",
       "first_seen_at": "2026-12-09T19:56:29.841114",
-      "last_seen_at": "2026-12-20T22:24:57.846896"
+      "last_seen_at": "2026-12-21T22:26:30.727393"
     },
     {
       "id": 1201234,
@@ -3404,7 +3930,7 @@
       ],
       "posted_at": "2026-12-09T10:24:16",
       "first_seen_at": "2026-12-09T21:43:56.292542",
-      "last_seen_at": "2026-12-20T23:34:44.144148"
+      "last_seen_at": "2026-12-21T21:00:29.304925"
     },
     {
       "id": 1200838,
@@ -3464,7 +3990,7 @@
       ],
       "posted_at": "2026-12-09T03:20:25",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1201323,
@@ -3513,7 +4039,7 @@
       ],
       "posted_at": "2026-12-09T03:19:27",
       "first_seen_at": "2026-12-09T21:56:55.904017",
-      "last_seen_at": "2026-12-20T23:52:31.012874"
+      "last_seen_at": "2026-12-21T21:11:01.157109"
     },
     {
       "id": 1200839,
@@ -3572,7 +4098,7 @@
       ],
       "posted_at": "2026-12-09T03:18:45",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1199607,
@@ -3637,7 +4163,7 @@
       ],
       "posted_at": "2026-12-09T01:22:54",
       "first_seen_at": "2026-12-09T19:40:59.639352",
-      "last_seen_at": "2026-12-20T19:28:30.834731"
+      "last_seen_at": "2026-12-21T19:29:13.502430"
     },
     {
       "id": 1199186,
@@ -3701,14 +4227,14 @@
       ],
       "posted_at": "2026-12-09T01:22:54",
       "first_seen_at": "2026-12-09T19:26:28.581868",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1198890,
       "title": "硬件工程师（存算与AI） - 芯片研发",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -3773,7 +4299,7 @@
       ],
       "posted_at": "2026-12-08T22:54:01.277000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1202885,
@@ -3843,7 +4369,7 @@
       ],
       "posted_at": "2026-12-08T10:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1200039,
@@ -3910,7 +4436,7 @@
       ],
       "posted_at": "2026-12-08T08:41:54",
       "first_seen_at": "2026-12-09T20:16:25.690555",
-      "last_seen_at": "2026-12-20T22:36:53.109624"
+      "last_seen_at": "2026-12-21T22:38:28.601697"
     },
     {
       "id": 1196562,
@@ -3969,7 +4495,7 @@
       ],
       "posted_at": "2026-12-08T06:47:52",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-20T19:09:16.649628"
+      "last_seen_at": "2026-12-21T19:09:24.843278"
     },
     {
       "id": 1196563,
@@ -4040,7 +4566,7 @@
       ],
       "posted_at": "2026-12-08T06:47:11",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-20T19:09:16.649628"
+      "last_seen_at": "2026-12-21T19:09:24.843278"
     },
     {
       "id": 1196565,
@@ -4100,7 +4626,7 @@
       ],
       "posted_at": "2026-12-08T06:45:43",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-20T19:09:16.649628"
+      "last_seen_at": "2026-12-21T19:09:24.843278"
     },
     {
       "id": 1196556,
@@ -4157,7 +4683,7 @@
       ],
       "posted_at": "2026-12-08T06:45:11",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-20T19:09:16.649628"
+      "last_seen_at": "2026-12-21T19:09:24.843278"
     },
     {
       "id": 1198646,
@@ -4212,7 +4738,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1194908,
@@ -4266,7 +4792,7 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-20T23:32:38.258963"
+      "last_seen_at": "2026-12-21T20:59:17.174705"
     },
     {
       "id": 1196944,
@@ -4327,7 +4853,7 @@
       ],
       "posted_at": "2026-12-07T02:23:30",
       "first_seen_at": "2026-12-08T19:26:59.373945",
-      "last_seen_at": "2026-12-20T21:00:51.418751"
+      "last_seen_at": "2026-12-21T21:06:52.159702"
     },
     {
       "id": 1196945,
@@ -4389,7 +4915,7 @@
       ],
       "posted_at": "2026-12-07T02:20:28",
       "first_seen_at": "2026-12-08T19:26:59.373945",
-      "last_seen_at": "2026-12-20T21:00:51.418751"
+      "last_seen_at": "2026-12-21T21:06:52.159702"
     },
     {
       "id": 1185452,
@@ -4452,7 +4978,7 @@
       ],
       "posted_at": "2026-12-07T00:00:00",
       "first_seen_at": "2026-12-03T16:09:20.251156",
-      "last_seen_at": "2026-12-20T19:57:36.454134"
+      "last_seen_at": "2026-12-21T19:46:58.569391"
     },
     {
       "id": 1194791,
@@ -4504,7 +5030,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:30:15.896949",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1194790,
@@ -4569,7 +5095,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:30:15.896949",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1194309,
@@ -4634,7 +5160,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:05:47.112024",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1194308,
@@ -4702,7 +5228,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:05:47.112024",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1194240,
@@ -4769,7 +5295,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:01:19.053459",
-      "last_seen_at": "2026-12-20T19:01:25.313690"
+      "last_seen_at": "2026-12-21T19:01:31.838041"
     },
     {
       "id": 1192891,
@@ -4826,7 +5352,7 @@
       ],
       "posted_at": "2026-12-04T08:18:10",
       "first_seen_at": "2026-12-04T20:35:43.027343",
-      "last_seen_at": "2026-12-20T21:08:51.069392"
+      "last_seen_at": "2026-12-21T21:14:54.416709"
     },
     {
       "id": 1193391,
@@ -4896,7 +5422,7 @@
       ],
       "posted_at": "2026-12-04T05:43:53",
       "first_seen_at": "2026-12-04T21:15:56.139987",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1191920,
@@ -4955,7 +5481,7 @@
       ],
       "posted_at": "2026-12-04T00:09:10.577000",
       "first_seen_at": "2026-12-04T19:18:14.862338",
-      "last_seen_at": "2026-12-20T19:21:56.075824"
+      "last_seen_at": "2026-12-21T19:22:37.677157"
     },
     {
       "id": 1192404,
@@ -5019,7 +5545,7 @@
       ],
       "posted_at": "2026-12-03T23:24:04.770000",
       "first_seen_at": "2026-12-04T19:50:20.248393",
-      "last_seen_at": "2026-12-20T19:33:30.502213"
+      "last_seen_at": "2026-12-21T19:36:16.898660"
     },
     {
       "id": 1192400,
@@ -5083,7 +5609,7 @@
       ],
       "posted_at": "2026-12-03T23:24:04.770000",
       "first_seen_at": "2026-12-04T19:50:02.350576",
-      "last_seen_at": "2026-12-20T19:33:08.507002"
+      "last_seen_at": "2026-12-21T19:35:54.134666"
     },
     {
       "id": 1192058,
@@ -5140,7 +5666,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1190072,
@@ -5201,7 +5727,7 @@
       ],
       "posted_at": "2026-12-03T10:46:47",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1190075,
@@ -5256,7 +5782,7 @@
       ],
       "posted_at": "2026-12-03T10:07:37",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1190096,
@@ -5313,7 +5839,7 @@
       ],
       "posted_at": "2026-12-03T09:40:08",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1187379,
@@ -5378,7 +5904,7 @@
       ],
       "posted_at": "2026-12-03T08:54:06",
       "first_seen_at": "2026-12-03T17:32:26.555904",
-      "last_seen_at": "2026-12-20T20:38:58.843851"
+      "last_seen_at": "2026-12-21T19:46:55.284958"
     },
     {
       "id": 1190231,
@@ -5439,7 +5965,7 @@
       ],
       "posted_at": "2026-12-03T03:26:34",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1185637,
@@ -5498,7 +6024,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1184020,
@@ -5555,7 +6081,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-20T19:06:58.822804"
+      "last_seen_at": "2026-12-21T19:05:46.353096"
     },
     {
       "id": 1188102,
@@ -5609,7 +6135,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188098,
@@ -5660,7 +6186,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188095,
@@ -5712,7 +6238,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1189013,
@@ -5833,7 +6359,7 @@
       ],
       "posted_at": "2026-12-02T07:38:28",
       "first_seen_at": "2026-12-03T18:58:01.526033",
-      "last_seen_at": "2026-12-20T22:04:35.708759"
+      "last_seen_at": "2026-12-21T22:06:22.355599"
     },
     {
       "id": 1191419,
@@ -5891,7 +6417,7 @@
       ],
       "posted_at": "2026-12-02T03:09:43",
       "first_seen_at": "2026-12-03T19:49:30.345773",
-      "last_seen_at": "2026-12-20T22:16:36.178302"
+      "last_seen_at": "2026-12-21T22:18:22.776604"
     },
     {
       "id": 1191420,
@@ -5950,7 +6476,7 @@
       ],
       "posted_at": "2026-12-02T03:09:18",
       "first_seen_at": "2026-12-03T19:49:30.345773",
-      "last_seen_at": "2026-12-20T22:16:36.178302"
+      "last_seen_at": "2026-12-21T22:18:22.776604"
     },
     {
       "id": 1185319,
@@ -6007,7 +6533,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185316,
@@ -6068,7 +6594,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185313,
@@ -6124,7 +6650,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185263,
@@ -6185,7 +6711,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185235,
@@ -6243,7 +6769,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185014,
@@ -6345,7 +6871,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1185013,
@@ -6460,7 +6986,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1185012,
@@ -6558,7 +7084,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1185011,
@@ -6646,7 +7172,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1185010,
@@ -6737,76 +7263,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
-    },
-    {
-      "id": 1186200,
-      "title": "软件研发工程师",
-      "company": "北电数智",
-      "brand": "北电数智",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://caz6yhvgk5z.jobs.feishu.cn/bedi/position/7714530218920544550/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "硬件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "测控技术与仪器",
-        "电子信息类",
-        "电子信息工程",
-        "自动化"
-      ],
-      "graduation_requirement": "本科及以上，电子信息、自动化、电气工程、测控等相关专业2027届毕业生。",
-      "major_requirement": "本科及以上，电子信息、自动化、电气工程、测控等相关专业2027届毕业生。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "模电、数电基础",
-        "Altium Designer / Cadence 等工具",
-        "原理图设计",
-        "硬件调试能力",
-        "ARM、STM32 等主控平台",
-        "电源设计",
-        "常用通信接口（I2C、SPI、UART、USB 等）",
-        "EMC、可靠性、安规测试基本要求",
-        "硬件故障、信号、电源类问题",
-        "跨团队沟通能力",
-        "文档规范"
-      ],
-      "posted_at": "2026-12-01T18:41:03.049000",
-      "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-20T19:24:53.670118"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1186792,
@@ -6865,7 +7322,7 @@
       ],
       "posted_at": "2026-12-01T06:26:29",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1184348,
@@ -6919,7 +7376,7 @@
       ],
       "posted_at": "2026-12-01T06:24:30",
       "first_seen_at": "2026-12-03T16:08:26.943678",
-      "last_seen_at": "2026-12-20T19:07:50.693457"
+      "last_seen_at": "2026-12-21T19:07:59.413136"
     },
     {
       "id": 1183967,
@@ -6974,7 +7431,7 @@
       ],
       "posted_at": "2026-12-01T06:24:30",
       "first_seen_at": "2026-12-03T16:04:35.583960",
-      "last_seen_at": "2026-12-20T19:06:28.451678"
+      "last_seen_at": "2026-12-21T19:05:08.707749"
     },
     {
       "id": 1185144,
@@ -7033,7 +7490,7 @@
       ],
       "posted_at": "2026-12-01T04:04:39",
       "first_seen_at": "2026-12-03T16:18:51.298920",
-      "last_seen_at": "2026-12-20T19:20:03.378818"
+      "last_seen_at": "2026-12-21T19:18:38.989277"
     },
     {
       "id": 1184998,
@@ -7092,7 +7549,7 @@
       ],
       "posted_at": "2026-12-01T04:04:39",
       "first_seen_at": "2026-12-03T16:16:59.535919",
-      "last_seen_at": "2026-12-20T19:10:46.880808"
+      "last_seen_at": "2026-12-21T19:28:57.762595"
     },
     {
       "id": 1186556,
@@ -7156,7 +7613,7 @@
       ],
       "posted_at": "2026-11-30T17:45:34.588000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-20T19:33:37.019328"
+      "last_seen_at": "2026-12-21T19:36:24.029797"
     },
     {
       "id": 1186545,
@@ -7222,7 +7679,7 @@
       ],
       "posted_at": "2026-11-30T17:45:34.588000",
       "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-20T19:33:17.029744"
+      "last_seen_at": "2026-12-21T19:36:02.787849"
     },
     {
       "id": 1183398,
@@ -7281,7 +7738,7 @@
       ],
       "posted_at": "2026-11-30T17:26:59",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-20T20:33:11.904236"
+      "last_seen_at": "2026-12-21T20:36:47.319782"
     },
     {
       "id": 1183375,
@@ -7343,7 +7800,7 @@
       ],
       "posted_at": "2026-11-30T17:26:59",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1188720,
@@ -7400,7 +7857,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1185803,
@@ -7483,7 +7940,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:24.189792",
-      "last_seen_at": "2026-12-20T19:57:09.817783"
+      "last_seen_at": "2026-12-21T19:40:41.678277"
     },
     {
       "id": 1180421,
@@ -7556,7 +8013,7 @@
       ],
       "posted_at": "2026-11-30T15:59:11",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180503,
@@ -7629,7 +8086,7 @@
       ],
       "posted_at": "2026-11-30T15:32:02",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1183794,
@@ -7685,7 +8142,7 @@
       ],
       "posted_at": "2026-11-30T14:20:59",
       "first_seen_at": "2026-11-30T23:19:47.349891",
-      "last_seen_at": "2026-12-20T21:22:28.998660"
+      "last_seen_at": "2026-12-21T21:26:28.906312"
     },
     {
       "id": 1184531,
@@ -7737,7 +8194,7 @@
       "skills": [],
       "posted_at": "2026-11-30T13:51:20",
       "first_seen_at": "2026-12-03T16:10:30.394410",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1183388,
@@ -7792,7 +8249,7 @@
       ],
       "posted_at": "2026-11-30T13:43:58",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1183412,
@@ -7849,7 +8306,7 @@
       ],
       "posted_at": "2026-11-30T13:42:02",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-20T20:33:11.904236"
+      "last_seen_at": "2026-12-21T20:36:47.319782"
     },
     {
       "id": 1183389,
@@ -7906,7 +8363,7 @@
       ],
       "posted_at": "2026-11-30T13:42:02",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1183025,
@@ -7973,7 +8430,7 @@
       ],
       "posted_at": "2026-11-30T13:14:40",
       "first_seen_at": "2026-11-30T21:29:20.134477",
-      "last_seen_at": "2026-12-20T19:13:25.457791"
+      "last_seen_at": "2026-12-21T19:13:37.649749"
     },
     {
       "id": 1183024,
@@ -8031,7 +8488,7 @@
       ],
       "posted_at": "2026-11-30T11:03:01",
       "first_seen_at": "2026-11-30T21:29:20.134477",
-      "last_seen_at": "2026-12-20T19:13:25.457791"
+      "last_seen_at": "2026-12-21T19:13:37.649749"
     },
     {
       "id": 1183014,
@@ -8092,7 +8549,7 @@
       ],
       "posted_at": "2026-11-30T11:03:01",
       "first_seen_at": "2026-11-30T21:29:03.122434",
-      "last_seen_at": "2026-12-20T19:11:02.240355"
+      "last_seen_at": "2026-12-21T19:11:10.125757"
     },
     {
       "id": 1183619,
@@ -8169,7 +8626,7 @@
       ],
       "posted_at": "2026-11-30T10:17:11",
       "first_seen_at": "2026-11-30T22:49:44.207958",
-      "last_seen_at": "2026-12-20T21:30:35.611611"
+      "last_seen_at": "2026-12-21T21:36:48.737942"
     },
     {
       "id": 1180505,
@@ -8244,7 +8701,7 @@
       ],
       "posted_at": "2026-11-30T10:14:25",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1182835,
@@ -8307,7 +8764,7 @@
       ],
       "posted_at": "2026-11-30T08:53:24",
       "first_seen_at": "2026-11-30T21:15:01.542855",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1195857,
@@ -8380,7 +8837,68 @@
       ],
       "posted_at": "2026-11-30T07:44:01",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
+    },
+    {
+      "id": 1215006,
+      "title": "嵌入式26创造者沙龙",
+      "company": "安克创新",
+      "brand": "安克创新",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XZmRc2hJtNi1LpxVZ33W4fX.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://anker-in.jobs.feishu.cn/index/position/7713910465847707940/detail",
+      "status": "open",
+      "cities": [
+        "上海",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "嵌入式26创造者沙龙\n毕业时间：2024年1月及以后毕业(24/25/26届)，以毕业证时间为准",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-30T02:35:45.757000",
+      "first_seen_at": "2026-12-18T19:01:05.735043",
+      "last_seen_at": "2026-12-21T19:05:37.441111"
     },
     {
       "id": 1182831,
@@ -8437,7 +8955,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T21:15:01.542855",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1182829,
@@ -8495,7 +9013,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T21:15:01.542855",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1182827,
@@ -8549,7 +9067,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T21:15:01.542855",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1182017,
@@ -8615,7 +9133,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:55:52.234171",
-      "last_seen_at": "2026-12-20T19:57:09.817783"
+      "last_seen_at": "2026-12-21T19:40:41.678277"
     },
     {
       "id": 1180083,
@@ -8671,7 +9189,7 @@
       "skills": [],
       "posted_at": "2026-11-29T17:57:27",
       "first_seen_at": "2026-11-29T22:17:06.850503",
-      "last_seen_at": "2026-12-20T20:33:11.904236"
+      "last_seen_at": "2026-12-21T20:36:47.319782"
     },
     {
       "id": 1180075,
@@ -8727,7 +9245,7 @@
       "skills": [],
       "posted_at": "2026-11-29T17:57:27",
       "first_seen_at": "2026-11-29T22:16:02.989049",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1179773,
@@ -8796,7 +9314,7 @@
       ],
       "posted_at": "2026-11-28T14:18:07",
       "first_seen_at": "2026-11-28T22:44:45.554414",
-      "last_seen_at": "2026-12-20T22:23:04.327858"
+      "last_seen_at": "2026-12-21T22:22:34.062032"
     },
     {
       "id": 1179747,
@@ -8856,7 +9374,7 @@
       ],
       "posted_at": "2026-11-28T13:57:04",
       "first_seen_at": "2026-11-28T21:24:38.317330",
-      "last_seen_at": "2026-12-20T20:57:45.929775"
+      "last_seen_at": "2026-12-21T20:01:36.457172"
     },
     {
       "id": 1179019,
@@ -8915,7 +9433,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179028,
@@ -8975,7 +9493,7 @@
       ],
       "posted_at": "2026-11-27T18:43:13",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179027,
@@ -9038,7 +9556,7 @@
       ],
       "posted_at": "2026-11-27T18:43:13",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179023,
@@ -9099,7 +9617,7 @@
       ],
       "posted_at": "2026-11-27T18:43:13",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179323,
@@ -9160,7 +9678,7 @@
       ],
       "posted_at": "2026-11-27T15:38:39",
       "first_seen_at": "2026-11-27T23:10:06.260794",
-      "last_seen_at": "2026-12-20T22:10:48.875072"
+      "last_seen_at": "2026-12-21T22:13:20.130066"
     },
     {
       "id": 1178861,
@@ -9219,7 +9737,7 @@
       ],
       "posted_at": "2026-11-27T15:17:58",
       "first_seen_at": "2026-11-27T21:41:41.902610",
-      "last_seen_at": "2026-12-20T21:42:35.234229"
+      "last_seen_at": "2026-12-21T20:18:05.821901"
     },
     {
       "id": 1178862,
@@ -9276,7 +9794,7 @@
       ],
       "posted_at": "2026-11-27T15:03:10",
       "first_seen_at": "2026-11-27T21:41:41.902610",
-      "last_seen_at": "2026-12-20T21:42:35.234229"
+      "last_seen_at": "2026-12-21T20:18:05.821901"
     },
     {
       "id": 1179326,
@@ -9337,7 +9855,7 @@
       ],
       "posted_at": "2026-11-27T14:45:23",
       "first_seen_at": "2026-11-27T23:10:06.260794",
-      "last_seen_at": "2026-12-20T22:10:48.875072"
+      "last_seen_at": "2026-12-21T22:13:20.130066"
     },
     {
       "id": 1179331,
@@ -9396,7 +9914,7 @@
       ],
       "posted_at": "2026-11-27T14:43:21",
       "first_seen_at": "2026-11-27T23:10:06.260794",
-      "last_seen_at": "2026-12-20T22:10:48.875072"
+      "last_seen_at": "2026-12-21T22:13:20.130066"
     },
     {
       "id": 1179333,
@@ -9455,7 +9973,7 @@
       ],
       "posted_at": "2026-11-27T14:42:31",
       "first_seen_at": "2026-11-27T23:10:06.260794",
-      "last_seen_at": "2026-12-20T22:10:48.875072"
+      "last_seen_at": "2026-12-21T22:13:20.130066"
     },
     {
       "id": 1179334,
@@ -9515,7 +10033,7 @@
       ],
       "posted_at": "2026-11-27T14:42:08",
       "first_seen_at": "2026-11-27T23:10:06.260794",
-      "last_seen_at": "2026-12-20T22:10:48.875072"
+      "last_seen_at": "2026-12-21T22:13:20.130066"
     },
     {
       "id": 1173612,
@@ -9569,7 +10087,7 @@
       ],
       "posted_at": "2026-11-27T09:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1182690,
@@ -9635,7 +10153,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:09:32.839470",
-      "last_seen_at": "2026-12-20T19:11:23.342156"
+      "last_seen_at": "2026-12-21T19:11:30.698331"
     },
     {
       "id": 1182674,
@@ -9701,7 +10219,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:08:35.136969",
-      "last_seen_at": "2026-12-20T19:09:34.308793"
+      "last_seen_at": "2026-12-21T19:09:43.814483"
     },
     {
       "id": 1182664,
@@ -9768,7 +10286,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:07:50.436021",
-      "last_seen_at": "2026-12-20T19:09:25.988132"
+      "last_seen_at": "2026-12-21T19:09:34.143326"
     },
     {
       "id": 1182338,
@@ -9820,7 +10338,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1174484,
@@ -10007,7 +10525,7 @@
       ],
       "posted_at": "2026-11-26T11:54:22",
       "first_seen_at": "2026-11-26T19:47:57.151004",
-      "last_seen_at": "2026-12-20T19:05:34.890039"
+      "last_seen_at": "2026-12-21T19:05:40.546232"
     },
     {
       "id": 1174793,
@@ -10068,7 +10586,7 @@
       ],
       "posted_at": "2026-11-26T11:51:27",
       "first_seen_at": "2026-11-26T19:47:57.151004",
-      "last_seen_at": "2026-12-20T19:05:34.890039"
+      "last_seen_at": "2026-12-21T19:05:40.546232"
     },
     {
       "id": 1176408,
@@ -10123,7 +10641,7 @@
       ],
       "posted_at": "2026-11-26T11:21:38",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-20T22:06:50.831631"
+      "last_seen_at": "2026-12-21T22:08:51.152142"
     },
     {
       "id": 1176410,
@@ -10186,7 +10704,7 @@
       ],
       "posted_at": "2026-11-26T11:20:27",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-20T22:06:50.831631"
+      "last_seen_at": "2026-12-21T22:08:51.152142"
     },
     {
       "id": 1175813,
@@ -10237,7 +10755,7 @@
       ],
       "posted_at": "2026-11-26T11:00:05",
       "first_seen_at": "2026-11-26T21:34:44.081715",
-      "last_seen_at": "2026-12-20T20:06:07.161642"
+      "last_seen_at": "2026-12-21T19:27:25.671333"
     },
     {
       "id": 1174347,
@@ -10295,7 +10813,7 @@
       ],
       "posted_at": "2026-11-26T10:06:00",
       "first_seen_at": "2026-11-26T19:15:52.147099",
-      "last_seen_at": "2026-12-20T19:02:20.400808"
+      "last_seen_at": "2026-12-21T19:02:41.335968"
     },
     {
       "id": 1173564,
@@ -10359,7 +10877,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1173563,
@@ -10424,7 +10942,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1172456,
@@ -10480,7 +10998,7 @@
       ],
       "posted_at": "2026-11-25T14:19:03",
       "first_seen_at": "2026-11-25T20:54:25.048071",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1171942,
@@ -10538,7 +11056,7 @@
       ],
       "posted_at": "2026-11-25T14:19:03",
       "first_seen_at": "2026-11-25T20:24:55.682197",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1172883,
@@ -10599,7 +11117,7 @@
       ],
       "posted_at": "2026-11-25T14:11:28",
       "first_seen_at": "2026-11-25T21:30:19.220743",
-      "last_seen_at": "2026-12-20T21:13:43.610104"
+      "last_seen_at": "2026-12-21T20:03:22.818492"
     },
     {
       "id": 1173329,
@@ -10655,7 +11173,7 @@
       ],
       "posted_at": "2026-11-25T10:54:48",
       "first_seen_at": "2026-11-25T22:44:11.965189",
-      "last_seen_at": "2026-12-20T22:23:25.354994"
+      "last_seen_at": "2026-12-21T22:24:33.399556"
     },
     {
       "id": 1173332,
@@ -10722,7 +11240,7 @@
       ],
       "posted_at": "2026-11-25T10:52:22",
       "first_seen_at": "2026-11-25T22:44:11.965189",
-      "last_seen_at": "2026-12-20T22:23:25.354994"
+      "last_seen_at": "2026-12-21T22:24:33.399556"
     },
     {
       "id": 1172369,
@@ -10780,7 +11298,7 @@
       ],
       "posted_at": "2026-11-25T09:51:24",
       "first_seen_at": "2026-11-25T20:28:05.310257",
-      "last_seen_at": "2026-12-20T19:57:36.454134"
+      "last_seen_at": "2026-12-21T19:46:58.569391"
     },
     {
       "id": 1172273,
@@ -10838,7 +11356,7 @@
       ],
       "posted_at": "2026-11-25T09:51:24",
       "first_seen_at": "2026-11-25T20:25:09.122318",
-      "last_seen_at": "2026-12-20T19:30:15.067919"
+      "last_seen_at": "2026-12-21T19:14:11.463156"
     },
     {
       "id": 1172272,
@@ -10895,7 +11413,7 @@
       ],
       "posted_at": "2026-11-25T09:51:24",
       "first_seen_at": "2026-11-25T20:21:58.278025",
-      "last_seen_at": "2026-12-20T19:10:59.805256"
+      "last_seen_at": "2026-12-21T19:30:25.750687"
     },
     {
       "id": 1170967,
@@ -10952,7 +11470,7 @@
       ],
       "posted_at": "2026-11-25T09:51:24",
       "first_seen_at": "2026-11-25T19:00:31.400327",
-      "last_seen_at": "2026-12-20T19:15:55.462118"
+      "last_seen_at": "2026-12-21T19:12:12.316549"
     },
     {
       "id": 1172617,
@@ -11006,7 +11524,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T21:07:45.509853",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1172616,
@@ -11060,7 +11578,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T21:07:45.509853",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1169023,
@@ -11219,7 +11737,7 @@
       ],
       "posted_at": "2026-11-24T14:59:42",
       "first_seen_at": "2026-11-24T23:00:47.264989",
-      "last_seen_at": "2026-12-20T21:00:51.418751"
+      "last_seen_at": "2026-12-21T21:06:52.159702"
     },
     {
       "id": 1169202,
@@ -11283,7 +11801,7 @@
       ],
       "posted_at": "2026-11-24T09:25:46",
       "first_seen_at": "2026-11-24T21:35:45.653535",
-      "last_seen_at": "2026-12-20T19:15:04.337436"
+      "last_seen_at": "2026-12-21T19:15:15.128636"
     },
     {
       "id": 1168692,
@@ -11345,7 +11863,7 @@
       ],
       "posted_at": "2026-11-24T09:25:46",
       "first_seen_at": "2026-11-24T20:37:32.694335",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1169246,
@@ -11406,7 +11924,7 @@
       ],
       "posted_at": "2026-11-24T06:28:25.353000",
       "first_seen_at": "2026-11-24T21:38:24.243777",
-      "last_seen_at": "2026-12-20T19:19:42.574649"
+      "last_seen_at": "2026-12-21T19:21:56.740789"
     },
     {
       "id": 1163260,
@@ -11468,7 +11986,7 @@
       ],
       "posted_at": "2026-11-23T17:19:56",
       "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1166035,
@@ -11527,7 +12045,7 @@
       ],
       "posted_at": "2026-11-23T14:08:03",
       "first_seen_at": "2026-11-23T21:59:08.142281",
-      "last_seen_at": "2026-12-21T00:16:35.763283"
+      "last_seen_at": "2026-12-21T21:24:48.846535"
     },
     {
       "id": 1166037,
@@ -11586,7 +12104,7 @@
       ],
       "posted_at": "2026-11-23T14:02:47",
       "first_seen_at": "2026-11-23T21:59:08.142281",
-      "last_seen_at": "2026-12-21T00:16:35.763283"
+      "last_seen_at": "2026-12-21T21:24:48.846535"
     },
     {
       "id": 1165638,
@@ -11643,7 +12161,7 @@
       ],
       "posted_at": "2026-11-23T10:57:45",
       "first_seen_at": "2026-11-23T21:33:46.721383",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1165651,
@@ -11699,7 +12217,7 @@
       ],
       "posted_at": "2026-11-23T10:28:56",
       "first_seen_at": "2026-11-23T21:33:46.721383",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1164437,
@@ -11770,7 +12288,7 @@
       ],
       "posted_at": "2026-11-23T08:17:35.953000",
       "first_seen_at": "2026-11-23T19:33:56.687341",
-      "last_seen_at": "2026-12-20T20:53:13.529049"
+      "last_seen_at": "2026-12-21T20:56:39.056986"
     },
     {
       "id": 1162661,
@@ -11818,7 +12336,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
