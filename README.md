@@ -1,8 +1,8 @@
 # 2027 电子硬件校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的电子硬件方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **154** 个，每天自动更新。
+最近 30 天企业官网新发布的电子硬件方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **152** 个，每天自动更新。
 
-最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>154</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_campus">锦鲤求职 · 电子硬件校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>152</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_campus">锦鲤求职 · 电子硬件校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_campus">
@@ -31,11 +31,11 @@
 ## 目录
 
 - [嵌入式软件工程师](#嵌入式软件工程师)（44）
-- [硬件工程师](#硬件工程师)（31）
+- [硬件工程师](#硬件工程师)（30）
 - [系统集成](#系统集成)（17）
 - [电源工程师](#电源工程师)（11）
 - [电子工程师](#电子工程师)（7）
-- [射频工程师](#射频工程师)（7）
+- [射频工程师](#射频工程师)（6）
 - [光学工程师](#光学工程师)（4）
 - [驱动开发工程师](#驱动开发工程师)（4）
 - [其他](#其他)（29）
@@ -123,7 +123,6 @@
 | **航天科技控股集团** | **[硬件工程师](https://jinliqiuzhi.com/jobs/1185011.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 哈尔滨 | 2026-12-02 | — |
 | ↳ | **[硬件工程师](https://jinliqiuzhi.com/jobs/1185010.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 哈尔滨 | 2026-12-02 | — |
 | **核工业理化工程研究院** | **[核理化院-电子枪设计科研岗(J31636)](https://jinliqiuzhi.com/jobs/1183412.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-11-30 | — |
-| **云意电气** | **[硬件工程师](https://jinliqiuzhi.com/jobs/1179773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 徐州 | 2026-11-28 | — |
 
 ## 系统集成
 
@@ -185,7 +184,6 @@
 | ↳ | **[电真空功率源/发射机工程师](https://jinliqiuzhi.com/jobs/1194309.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E5%B0%84%E9%A2%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-07 | — |
 | ↳ | **[电真空功率源/发射机工程师](https://jinliqiuzhi.com/jobs/1194240.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E5%B0%84%E9%A2%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-07 | — |
 | **零跑汽车** | **[校招-整车EMC工程师(J18039)](https://jinliqiuzhi.com/jobs/1190231.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E5%B0%84%E9%A2%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-03 | — |
-| **景旺电子科技** | **[SI射频仿真岗（27届校招—Base珠海金湾区）](https://jinliqiuzhi.com/jobs/1179747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_campus&utm_content=%E5%B0%84%E9%A2%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 珠海 | 2026-11-28 | — |
 
 ## 光学工程师
 
